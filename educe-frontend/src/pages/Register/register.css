@@ -1,0 +1,323 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f5a2a, #1a7a3a, #28a745);
+  padding: 1.5rem;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 520px;
+}
+
+.register-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 1.8rem;
+}
+
+.register-header h1 {
+  font-size: 1.8rem;
+  color: #0a2a44;
+  margin-bottom: 0.3rem;
+}
+
+.register-header h1 i {
+  color: #28a745;
+}
+
+.register-header h2 {
+  font-size: 1.4rem;
+  color: #1a3a5c;
+  margin-bottom: 0.3rem;
+}
+
+.register-header p {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.register-form .form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.register-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.register-form .form-group.half {
+  flex: 1;
+}
+
+.register-form .form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.3rem;
+}
+
+.register-form .form-group label i {
+  color: #28a745;
+  margin-right: 0.4rem;
+}
+
+.register-form .form-group input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.register-form .form-group input:focus {
+  outline: none;
+  border-color: #28a745;
+  box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.1);
+}
+
+.register-form .form-group input.error {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+.error-text {
+  display: block;
+  color: #dc2626;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.valid-text {
+  display: block;
+  color: #16a34a;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.valid-text i {
+  margin-right: 0.3rem;
+}
+
+.password-requirements {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.password-requirements small {
+  display: block;
+  font-size: 0.7rem;
+  color: #6b7280;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+
+.password-requirements ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.2rem 0.5rem;
+}
+
+.password-requirements ul li {
+  font-size: 0.65rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: all 0.3s ease;
+}
+
+.password-requirements ul li.valid {
+  color: #16a34a;
+}
+
+.password-requirements ul li.invalid {
+  color: #9ca3af;
+}
+
+.password-requirements ul li i {
+  font-size: 0.5rem;
+}
+
+.password-requirements ul li.valid i {
+  color: #16a34a;
+}
+
+.password-requirements ul li.invalid i {
+  color: #d1d5db;
+}
+
+.terminos-group {
+  margin-top: 0.5rem;
+  padding: 0.8rem 1rem;
+  background: #f8fafc;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.terminos-label {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #374151;
+}
+
+.terminos-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  accent-color: #28a745;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.terminos-label input[type="checkbox"].error {
+  accent-color: #dc2626;
+}
+
+.terminos-text {
+  line-height: 1.5;
+  text-align: left;
+}
+
+.terminos-text a {
+  color: #28a745;
+  font-weight: 500;
+  text-decoration: none;
+  margin: 0 2px;
+}
+
+.terminos-text a:hover {
+  text-decoration: underline;
+}
+
+.terminos-group .error-text {
+  display: block;
+  margin-top: 0.3rem;
+  padding-left: 2.2rem;
+  color: #dc2626;
+  font-size: 0.75rem;
+}
+
+.alert-error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.alert-error i {
+  margin-right: 0.5rem;
+}
+
+.alert-success {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #166534;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.alert-success i {
+  margin-right: 0.5rem;
+}
+
+.btn-register {
+  width: 100%;
+  padding: 0.8rem;
+  background: linear-gradient(135deg, #1a7a3a, #28a745);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 0.3rem;
+}
+
+.btn-register:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(26, 122, 58, 0.35);
+}
+
+.btn-register:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.login-link a {
+  color: #28a745;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+.register-footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 640px) {
+  .register-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .register-form .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .password-requirements ul {
+    grid-template-columns: 1fr;
+  }
+
+  .terminos-label {
+    font-size: 0.75rem;
+    gap: 0.5rem;
+  }
+  
+  .terminos-label input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    min-width: 16px;
+  }
+}

@@ -1,0 +1,205 @@
+.forgot-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f5a2a, #1a7a3a, #28a745);
+  padding: 1.5rem;
+}
+
+.forgot-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.forgot-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.forgot-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.forgot-header h1 {
+  font-size: 1.8rem;
+  color: #0a2a44;
+  margin-bottom: 0.3rem;
+}
+
+.forgot-header h1 i {
+  color: #28a745;
+}
+
+.forgot-header h2 {
+  font-size: 1.4rem;
+  color: #1a3a5c;
+  margin-bottom: 0.3rem;
+}
+
+.forgot-header p {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.forgot-header p strong {
+  color: #0a2a44;
+}
+
+.forgot-form .form-group {
+  margin-bottom: 1.2rem;
+}
+
+.forgot-form .form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.3rem;
+}
+
+.forgot-form .form-group label i {
+  color: #28a745;
+  margin-right: 0.4rem;
+}
+
+.forgot-form .form-group input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.forgot-form .form-group input:focus {
+  outline: none;
+  border-color: #28a745;
+  box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.1);
+}
+
+.forgot-form .form-group small {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.7rem;
+  color: #6b7280;
+}
+
+.alert-error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.alert-error i {
+  margin-right: 0.5rem;
+}
+
+.alert-success {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #166534;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.alert-success i {
+  margin-right: 0.5rem;
+}
+
+.btn-forgot {
+  width: 100%;
+  padding: 0.8rem;
+  background: linear-gradient(135deg, #1a7a3a, #28a745);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.btn-forgot:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(26, 122, 58, 0.35);
+}
+
+.btn-forgot:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.codigo-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.reenviar-link {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.btn-reenviar {
+  background: none;
+  border: none;
+  color: #28a745;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-reenviar:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.btn-reenviar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.back-link {
+  text-align: center;
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+}
+
+.back-link a {
+  color: #28a745;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.back-link a:hover {
+  text-decoration: underline;
+}
+
+.forgot-footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 640px) {
+  .forgot-card {
+    padding: 1.5rem 1rem;
+  }
+}

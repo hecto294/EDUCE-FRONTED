@@ -1,0 +1,157 @@
+/* ===== NAVBAR DASHBOARD - NEGRA ===== */
+.navbar-dashboard {
+  background: #0a0a0a;
+  padding: 0.7rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 3px solid #28a745;
+  width: 100%;
+}
+
+.navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.navbar-logo i {
+  color: #28a745;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.user-profile-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.user-profile-nav i {
+  font-size: 1.3rem;
+  color: #28a745;
+}
+
+.btn-logout-nav {
+  background: rgba(255, 0, 0, 0.15);
+  color: white;
+  border: 1.5px solid rgba(255, 0, 0, 0.3);
+  padding: 0.35rem 1.2rem;
+  border-radius: 25px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btn-logout-nav:hover {
+  background: rgba(255, 0, 0, 0.25);
+  border-color: rgba(255, 0, 0, 0.5);
+  transform: scale(1.02);
+}
+
+.menu-hamburger-nav {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 0.3rem;
+}
+
+.mobile-menu-nav {
+  display: none;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 0.7rem;
+}
+
+.user-profile-mobile {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  font-size: 0.9rem;
+  padding: 0.3rem 0;
+}
+
+.user-profile-mobile i {
+  font-size: 1.5rem;
+  color: #28a745;
+}
+
+.btn-logout-mobile {
+  background: rgba(255, 0, 0, 0.15);
+  color: white;
+  border: 1.5px solid rgba(255, 0, 0, 0.3);
+  padding: 0.4rem 1rem;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+@media (max-width: 768px) {
+  .navbar-dashboard {
+    padding: 0.7rem 1rem;
+  }
+
+  .btn-logout-nav {
+    display: none;
+  }
+
+  .user-profile-nav {
+    display: none;
+  }
+
+  .menu-hamburger-nav {
+    display: block;
+  }
+
+  .mobile-menu-nav {
+    display: flex;
+  }
+}
+
+@media (min-width: 769px) {
+  .mobile-menu-nav {
+    display: none !important;
+  }
+}
